@@ -1,0 +1,5 @@
+outs:
+- md5: d9cb876b2f7ddec596a09abba67a77f2
+  size: 466
+  hash: md5
+  path: win_sample.csv
